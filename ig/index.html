@@ -19,5 +19,5 @@ footer{margin-top:24px;font-size:12px;color:#8e8e93}
 <p class="ad">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 <h1>방금 본 영상 속 그 물건</h1><p class="sub">최근 영상이 맨 위예요. 버튼을 누르면 쿠팡 상품 페이지로 가요.</p>
 <p class="sub">아직 올린 제품이 없어요.</p>
-<footer>가격 · 재고 · 배송은 누른 뒤 쿠팡 상품 페이지에서 확인하세요. 카드의 숫자는 적힌 날짜 기준이에요.</footer>
-</main><script>document.querySelectorAll("[data-at]").forEach(c=>{if(Date.now()<+c.dataset.at)c.remove()})</script></body></html>
+<footer>가격 · 재고 · 배송은 누른 뒤 쿠팡 상품 페이지에서 확인하세요. 카드의 숫자는 적힌 날짜 기준이에요. 방문 수와 누른 수만 셉니다(쿠키 · 개인정보 저장 없음).</footer>
+</main><script>document.querySelectorAll("[data-at]").forEach(c=>{if(Date.now()<+c.dataset.at)c.remove()})</script><script>(()=>{const H="https://coupang-linkpage-stats.ttechang.workers.dev/h",ch=location.pathname.split("/")[1]||"home",s=b=>{b=JSON.stringify(b);navigator.sendBeacon?navigator.sendBeacon(H,b):fetch(H,{method:"POST",body:b,keepalive:true,mode:"no-cors"})};try{if(!sessionStorage["v_"+ch]){sessionStorage["v_"+ch]=1;s({ch,k:"v"})}}catch(e){s({ch,k:"v"})}document.addEventListener("click",e=>{const a=e.target.closest('a[href*="link.coupang.com"]');if(!a)return;const c=a.closest("[id^=p-]");if(!c)return;s({ch,k:a.classList.contains("pic")?"p":"b",card:c.id.slice(2),label:(c.querySelector(".name")||{}).textContent||""})})})()</script></body></html>
